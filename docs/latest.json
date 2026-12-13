@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T22:22:09+09:00",
+  "checked_at": "2026-12-13T22:37:11+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -10,9 +10,9 @@
     "message": "複数サイトでサーバーエラーまたはタイムアウトを確認しました。広域的事象の可能性があります。",
     "counts": {
       "OK": 2,
-      "SLOW": 2,
+      "SLOW": 1,
       "VERY_SLOW": 0,
-      "SERVER_ERROR": 1,
+      "SERVER_ERROR": 2,
       "TIMEOUT": 1,
       "UNKNOWN": 1
     },
@@ -24,48 +24,48 @@
       "name": "国際農研機関リポジトリ",
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 13.729,
-      "state": "SLOW",
-      "error_type": null,
-      "error": null
+      "status_code": null,
+      "elapsed_sec": 20.701,
+      "state": "TIMEOUT",
+      "error_type": "timeout",
+      "error": "Request timed out after 20 seconds."
     },
     {
       "name": "農研機構機関リポジトリ",
       "url": "https://repository.naro.go.jp/",
       "primary": false,
-      "status_code": 502,
-      "elapsed_sec": 0.719,
-      "state": "SERVER_ERROR",
-      "error_type": null,
-      "error": "HTTP 502: Bad Gateway"
-    },
-    {
-      "name": "つくばリポジトリ",
-      "url": "https://tsukuba.repo.nii.ac.jp/",
-      "primary": false,
       "status_code": 200,
-      "elapsed_sec": 14.883,
+      "elapsed_sec": 11.812,
       "state": "SLOW",
       "error_type": null,
       "error": null
     },
     {
+      "name": "つくばリポジトリ",
+      "url": "https://tsukuba.repo.nii.ac.jp/",
+      "primary": false,
+      "status_code": 502,
+      "elapsed_sec": 0.663,
+      "state": "SERVER_ERROR",
+      "error_type": null,
+      "error": "HTTP 502: Bad Gateway"
+    },
+    {
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
-      "status_code": null,
-      "elapsed_sec": 20.691,
-      "state": "TIMEOUT",
-      "error_type": "timeout",
-      "error": "Request timed out after 20 seconds."
+      "status_code": 502,
+      "elapsed_sec": 0.679,
+      "state": "SERVER_ERROR",
+      "error_type": null,
+      "error": "HTTP 502: Bad Gateway"
     },
     {
       "name": "ResearchMap(参考)",
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 403,
-      "elapsed_sec": 0.789,
+      "elapsed_sec": 0.65,
       "state": "UNKNOWN",
       "error_type": null,
       "error": "HTTP 403: Forbidden"
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 1.628,
+      "elapsed_sec": 1.619,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 1.019,
+      "elapsed_sec": 1.251,
       "state": "OK",
       "error_type": null,
       "error": null
