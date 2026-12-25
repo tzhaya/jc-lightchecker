@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T14:22:18+09:00",
+  "checked_at": "2026-12-25T14:37:16+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -10,8 +10,8 @@
     "message": "複数サイトで応答遅延または異常を確認しました。広域的遅延の可能性があります。",
     "counts": {
       "OK": 3,
-      "SLOW": 3,
-      "VERY_SLOW": 0,
+      "SLOW": 2,
+      "VERY_SLOW": 1,
       "SERVER_ERROR": 1,
       "TIMEOUT": 0,
       "UNKNOWN": 0
@@ -25,8 +25,8 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 9.026,
-      "state": "SLOW",
+      "elapsed_sec": 16.552,
+      "state": "VERY_SLOW",
       "error_type": null,
       "error": null
     },
@@ -35,7 +35,7 @@
       "url": "https://repository.naro.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 8.042,
+      "elapsed_sec": 14.108,
       "state": "SLOW",
       "error_type": null,
       "error": null
@@ -45,7 +45,7 @@
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 8.969,
+      "elapsed_sec": 6.849,
       "state": "SLOW",
       "error_type": null,
       "error": null
@@ -55,7 +55,7 @@
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
       "status_code": 502,
-      "elapsed_sec": 1.036,
+      "elapsed_sec": 0.607,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 502: Bad Gateway"
@@ -65,7 +65,7 @@
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.777,
+      "elapsed_sec": 1.227,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 2.578,
+      "elapsed_sec": 1.509,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.976,
+      "elapsed_sec": 1.114,
       "state": "OK",
       "error_type": null,
       "error": null
