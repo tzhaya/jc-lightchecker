@@ -1,20 +1,20 @@
 {
-  "checked_at": "2026-12-26T23:52:12+09:00",
+  "checked_at": "2026-12-27T00:07:27+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
     "timeout_sec": 20
   },
   "summary": {
-    "level": "OK",
-    "message": "大きな異常は確認されていません。",
+    "level": "VERY_SLOW",
+    "message": "複数サイトで応答遅延または異常を確認しました。広域的遅延の可能性があります。",
     "counts": {
-      "OK": 7,
+      "OK": 2,
       "SLOW": 0,
       "VERY_SLOW": 0,
       "SERVER_ERROR": 0,
-      "TIMEOUT": 0,
-      "UNKNOWN": 0
+      "TIMEOUT": 1,
+      "UNKNOWN": 4
     },
     "total": 7,
     "primary_state": null
@@ -24,58 +24,58 @@
       "name": "国際農研機関リポジトリ",
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 2.148,
-      "state": "OK",
+      "status_code": 400,
+      "elapsed_sec": 0.68,
+      "state": "UNKNOWN",
       "error_type": null,
-      "error": null
+      "error": "HTTP 400: Bad Request"
     },
     {
       "name": "農研機構機関リポジトリ",
       "url": "https://repository.naro.go.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 1.378,
-      "state": "OK",
+      "status_code": 400,
+      "elapsed_sec": 0.725,
+      "state": "UNKNOWN",
       "error_type": null,
-      "error": null
+      "error": "HTTP 400: Bad Request"
     },
     {
       "name": "つくばリポジトリ",
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 0.981,
-      "state": "OK",
+      "status_code": 400,
+      "elapsed_sec": 0.571,
+      "state": "UNKNOWN",
       "error_type": null,
-      "error": null
+      "error": "HTTP 400: Bad Request"
     },
     {
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 1.524,
-      "state": "OK",
+      "status_code": 400,
+      "elapsed_sec": 0.596,
+      "state": "UNKNOWN",
       "error_type": null,
-      "error": null
+      "error": "HTTP 400: Bad Request"
     },
     {
       "name": "ResearchMap(参考)",
       "url": "https://researchmap.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 0.86,
-      "state": "OK",
-      "error_type": null,
-      "error": null
+      "status_code": null,
+      "elapsed_sec": 20.014,
+      "state": "TIMEOUT",
+      "error_type": "timeout",
+      "error": "Request timed out after 20 seconds."
     },
     {
       "name": "IRDB(参考)",
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 1.627,
+      "elapsed_sec": 1.076,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.724,
+      "elapsed_sec": 1.012,
       "state": "OK",
       "error_type": null,
       "error": null
