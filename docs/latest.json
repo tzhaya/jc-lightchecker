@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T06:22:12+09:00",
+  "checked_at": "2026-12-29T06:37:15+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -9,11 +9,11 @@
     "level": "SERVER_ERROR",
     "message": "複数サイトでサーバーエラーまたはタイムアウトを確認しました。広域的事象の可能性があります。",
     "counts": {
-      "OK": 1,
-      "SLOW": 1,
-      "VERY_SLOW": 1,
-      "SERVER_ERROR": 3,
-      "TIMEOUT": 1,
+      "OK": 5,
+      "SLOW": 0,
+      "VERY_SLOW": 0,
+      "SERVER_ERROR": 2,
+      "TIMEOUT": 0,
       "UNKNOWN": 0
     },
     "total": 7,
@@ -25,8 +25,8 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 15.872,
-      "state": "VERY_SLOW",
+      "elapsed_sec": 4.528,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -35,8 +35,8 @@
       "url": "https://repository.naro.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 5.488,
-      "state": "SLOW",
+      "elapsed_sec": 2.382,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -44,18 +44,18 @@
       "name": "つくばリポジトリ",
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 502,
-      "elapsed_sec": 0.542,
-      "state": "SERVER_ERROR",
+      "status_code": 200,
+      "elapsed_sec": 2.72,
+      "state": "OK",
       "error_type": null,
-      "error": "HTTP 502: Bad Gateway"
+      "error": null
     },
     {
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
       "status_code": 502,
-      "elapsed_sec": 0.639,
+      "elapsed_sec": 0.441,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 502: Bad Gateway"
@@ -65,7 +65,7 @@
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.856,
+      "elapsed_sec": 0.794,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -74,18 +74,18 @@
       "name": "IRDB(参考)",
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
-      "status_code": null,
-      "elapsed_sec": 20.865,
-      "state": "TIMEOUT",
-      "error_type": "timeout",
-      "error": "Request timed out after 20 seconds."
+      "status_code": 200,
+      "elapsed_sec": 0.828,
+      "state": "OK",
+      "error_type": null,
+      "error": null
     },
     {
       "name": "AgriKnowledge(参考)",
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 503,
-      "elapsed_sec": 0.962,
+      "elapsed_sec": 0.617,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 503: Service Temporarily Unavailable"
