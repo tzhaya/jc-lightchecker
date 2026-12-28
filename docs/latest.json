@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T14:52:16+09:00",
+  "checked_at": "2026-12-28T15:07:14+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -12,8 +12,8 @@
       "OK": 3,
       "SLOW": 1,
       "VERY_SLOW": 1,
-      "SERVER_ERROR": 2,
-      "TIMEOUT": 0,
+      "SERVER_ERROR": 1,
+      "TIMEOUT": 1,
       "UNKNOWN": 0
     },
     "total": 7,
@@ -25,8 +25,8 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 15.476,
-      "state": "VERY_SLOW",
+      "elapsed_sec": 12.222,
+      "state": "SLOW",
       "error_type": null,
       "error": null
     },
@@ -35,8 +35,8 @@
       "url": "https://repository.naro.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 8.423,
-      "state": "SLOW",
+      "elapsed_sec": 18.57,
+      "state": "VERY_SLOW",
       "error_type": null,
       "error": null
     },
@@ -44,18 +44,18 @@
       "name": "つくばリポジトリ",
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 502,
-      "elapsed_sec": 0.972,
-      "state": "SERVER_ERROR",
-      "error_type": null,
-      "error": "HTTP 502: Bad Gateway"
+      "status_code": null,
+      "elapsed_sec": 20.616,
+      "state": "TIMEOUT",
+      "error_type": "timeout",
+      "error": "Request timed out after 20 seconds."
     },
     {
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
       "status_code": 502,
-      "elapsed_sec": 0.688,
+      "elapsed_sec": 0.623,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 502: Bad Gateway"
@@ -65,7 +65,7 @@
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.768,
+      "elapsed_sec": 1.219,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 1.395,
+      "elapsed_sec": 1.22,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.8,
+      "elapsed_sec": 1.452,
       "state": "OK",
       "error_type": null,
       "error": null
