@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T09:22:12+09:00",
+  "checked_at": "2026-12-30T09:37:12+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -9,10 +9,10 @@
     "level": "SERVER_ERROR",
     "message": "複数サイトでサーバーエラーまたはタイムアウトを確認しました。広域的事象の可能性があります。",
     "counts": {
-      "OK": 1,
-      "SLOW": 2,
+      "OK": 2,
+      "SLOW": 0,
       "VERY_SLOW": 1,
-      "SERVER_ERROR": 2,
+      "SERVER_ERROR": 3,
       "TIMEOUT": 1,
       "UNKNOWN": 0
     },
@@ -25,8 +25,8 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 8.546,
-      "state": "SLOW",
+      "elapsed_sec": 17.479,
+      "state": "VERY_SLOW",
       "error_type": null,
       "error": null
     },
@@ -35,8 +35,8 @@
       "url": "https://repository.naro.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 17.421,
-      "state": "VERY_SLOW",
+      "elapsed_sec": 4.736,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -44,18 +44,18 @@
       "name": "つくばリポジトリ",
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 10.575,
-      "state": "SLOW",
+      "status_code": 502,
+      "elapsed_sec": 0.57,
+      "state": "SERVER_ERROR",
       "error_type": null,
-      "error": null
+      "error": "HTTP 502: Bad Gateway"
     },
     {
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
       "status_code": null,
-      "elapsed_sec": 20.462,
+      "elapsed_sec": 20.437,
       "state": "TIMEOUT",
       "error_type": "timeout",
       "error": "Request timed out after 20 seconds."
@@ -65,7 +65,7 @@
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 1.071,
+      "elapsed_sec": 0.772,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 500,
-      "elapsed_sec": 1.806,
+      "elapsed_sec": 1.219,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 500: 500 Service unavailable (with message)"
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 503,
-      "elapsed_sec": 0.951,
+      "elapsed_sec": 0.786,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 503: Service Temporarily Unavailable"
