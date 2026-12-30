@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T18:22:34+09:00",
+  "checked_at": "2026-12-30T18:37:23+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -9,8 +9,8 @@
     "level": "SERVER_ERROR",
     "message": "複数サイトでサーバーエラーまたはタイムアウトを確認しました。広域的事象の可能性があります。",
     "counts": {
-      "OK": 2,
-      "SLOW": 3,
+      "OK": 5,
+      "SLOW": 0,
       "VERY_SLOW": 0,
       "SERVER_ERROR": 2,
       "TIMEOUT": 0,
@@ -25,8 +25,8 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 5.888,
-      "state": "SLOW",
+      "elapsed_sec": 2.559,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -35,8 +35,8 @@
       "url": "https://repository.naro.go.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 6.822,
-      "state": "SLOW",
+      "elapsed_sec": 1.397,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -45,7 +45,7 @@
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.836,
+      "elapsed_sec": 1.017,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -55,8 +55,8 @@
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 6.519,
-      "state": "SLOW",
+      "elapsed_sec": 2.805,
+      "state": "OK",
       "error_type": null,
       "error": null
     },
@@ -65,7 +65,7 @@
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.688,
+      "elapsed_sec": 0.736,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 500,
-      "elapsed_sec": 0.924,
+      "elapsed_sec": 0.875,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 500: 500 Service unavailable (with message)"
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 503,
-      "elapsed_sec": 0.686,
+      "elapsed_sec": 0.639,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 503: Service Temporarily Unavailable"
