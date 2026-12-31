@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T15:07:15+09:00",
+  "checked_at": "2026-12-31T15:22:14+09:00",
   "thresholds": {
     "slow_sec": 5,
     "very_slow_sec": 15,
@@ -10,8 +10,8 @@
     "message": "複数サイトでサーバーエラーまたはタイムアウトを確認しました。広域的事象の可能性があります。",
     "counts": {
       "OK": 1,
-      "SLOW": 2,
-      "VERY_SLOW": 1,
+      "SLOW": 3,
+      "VERY_SLOW": 0,
       "SERVER_ERROR": 2,
       "TIMEOUT": 1,
       "UNKNOWN": 0
@@ -25,7 +25,7 @@
       "url": "https://jircas.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 10.035,
+      "elapsed_sec": 8.081,
       "state": "SLOW",
       "error_type": null,
       "error": null
@@ -34,18 +34,18 @@
       "name": "農研機構機関リポジトリ",
       "url": "https://repository.naro.go.jp/",
       "primary": false,
-      "status_code": null,
-      "elapsed_sec": 20.536,
-      "state": "TIMEOUT",
-      "error_type": "timeout",
-      "error": "Request timed out after 20 seconds."
+      "status_code": 200,
+      "elapsed_sec": 8.631,
+      "state": "SLOW",
+      "error_type": null,
+      "error": null
     },
     {
       "name": "つくばリポジトリ",
       "url": "https://tsukuba.repo.nii.ac.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 11.76,
+      "elapsed_sec": 8.13,
       "state": "SLOW",
       "error_type": null,
       "error": null
@@ -54,18 +54,18 @@
       "name": "情報学広場",
       "url": "https://ipsj.ixsq.nii.ac.jp/",
       "primary": false,
-      "status_code": 200,
-      "elapsed_sec": 19.425,
-      "state": "VERY_SLOW",
-      "error_type": null,
-      "error": null
+      "status_code": null,
+      "elapsed_sec": 20.5,
+      "state": "TIMEOUT",
+      "error_type": "timeout",
+      "error": "Request timed out after 20 seconds."
     },
     {
       "name": "ResearchMap(参考)",
       "url": "https://researchmap.jp/",
       "primary": false,
       "status_code": 200,
-      "elapsed_sec": 0.904,
+      "elapsed_sec": 1.275,
       "state": "OK",
       "error_type": null,
       "error": null
@@ -75,7 +75,7 @@
       "url": "https://irdb.nii.ac.jp/",
       "primary": false,
       "status_code": 500,
-      "elapsed_sec": 1.371,
+      "elapsed_sec": 4.43,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 500: 500 Service unavailable (with message)"
@@ -85,7 +85,7 @@
       "url": "https://agriknowledge.affrc.go.jp/",
       "primary": false,
       "status_code": 503,
-      "elapsed_sec": 0.945,
+      "elapsed_sec": 1.2,
       "state": "SERVER_ERROR",
       "error_type": null,
       "error": "HTTP 503: Service Temporarily Unavailable"
